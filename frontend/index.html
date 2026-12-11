@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WatchParty - Video Lounge & Stage</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              discord: {
+                darkest: '#1e1f22',
+                sidebar: '#2b2d31',
+                main: '#313338',
+                card: '#383a40',
+                hover: '#35373c',
+                elevated: '#404249',
+                border: '#3f4147',
+                divider: '#4e5058',
+                blurple: '#5865f2',
+                'blurple-hover': '#4752c4',
+                green: '#23a55a',
+                'green-hover': '#1a7f43',
+                red: '#f23f43',
+                'red-hover': '#da373c',
+                yellow: '#f0b232',
+                text: '#f2f3f5',
+                muted: '#949ba4',
+                subtext: '#dbdee1'
+              }
+            }
+          }
+        }
+      }
+    </script>
+
+  </head>
+  <body class="bg-[#313338] text-[#f2f3f5] min-h-screen font-sans selection:bg-[#5865f2] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
